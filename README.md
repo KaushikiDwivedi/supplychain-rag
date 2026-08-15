@@ -4,6 +4,20 @@ A Retrieval-Augmented Generation (RAG) tool that lets a buyer ask questions
 in plain English and get answers grounded in Meridian's Q1 FY2025-26 supply
 chain review and procurement policy handbook, with page-level sources.
 
+
+
+
+
+DEMO VIDEO
+
+&#x20;
+
+
+
+https://drive.google.com/file/d/1dMC5hKZSzwgZa6oYuq973DA9Ba1BghAG/view?usp=sharing
+
+
+
 ## Documents used
 
 * `data/Meridian\_Supply\_Chain\_Review\_Q1\_FY2025-26.pdf`
